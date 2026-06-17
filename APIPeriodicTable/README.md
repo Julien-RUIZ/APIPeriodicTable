@@ -15,8 +15,12 @@
 
 Principe d'installation : 
 
-- Clonez le dépôt GitHub sur votre machine locale
+- Clonez le dépôt GitHub sur votre machine locale.
 - Le dossier vendor n'est pas inclus dans le dépôt, il est donc nécessaire d'installer les dépendances via Composer. Utiliser la commande "composer install".
-- Dupliquez le fichier .env en créant un fichier .env.local, puis configurez-le avec les informations de connexion à la base de données.
+- Dupliquez le fichier .env en créant un fichier .env.local, puis configurez la variable DATABASE_URL avec les informations de connexion à la base de données fournies par le service `database` du docker-compose.yml, par exemple : `DATABASE_URL="mysql://root:root@127.0.0.1:3306/apiperiodictable?serverVersion=8.0&charset=utf8mb4"`.
+- Démarrez la base de données via Docker avec la commande "docker compose up -d".
+- Appliquez les migrations Doctrine avec la commande "php bin/console doctrine:migrations:migrate".
+- Lancez le serveur local avec la commande "symfony server:start" (ou "php -S 127.0.0.1:8000 -t public").
 
+Dernière mise à jour : 17/06/2026
 
