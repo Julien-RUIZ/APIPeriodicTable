@@ -410,7 +410,7 @@ CREATE TABLE IF NOT EXISTS `user` (
 --
 
 INSERT INTO `user` (`id`, `email`, `roles`, `password`, `username`) VALUES
-(23, 'user0@mail.fr', '[\"ROLE_SUPER_ADMIN\"]', '$2y$13$X1LiIHzPqdHXUVElmySam.DpXAPVlqq.sGSiCtuzvWNL/fZQ0y8ia', 'user00'),
+(23, 'user0@mail.fr', '[\"ROLE_SUPER_ADMIN\"]', '$2y$13$X1LiIHzPqdHXUVElmySam.DpXAPVlqq.sGSiCtuzvWNL/fZQ0y8ia', 'user0'),
 (24, 'user1@mail.fr', '[\"ROLE_ADMIN\"]', '$2y$13$FabLQO4X4c.FeGZ3119HHuv9UeQP0pq3AJc.0hg4OEL5fkFrxjv/m', 'user1'),
 (25, 'user2@mail.fr', '[\"ROLE_USER\"]', '$2y$13$vvDIfzVv4H7gqe8Affw9Y.Nlwf1pCXnv9cB4z16aMrn4Dn2UEmD0W', 'user2');
 
